@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aifano-python"
+version = "0.1.0"
+description = "Unofficial sample: Python client for the Aifano document API."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+classifiers = ["Private :: Do Not Upload"]
+
+[tool.setuptools]
+py-modules = ["aifano"]
